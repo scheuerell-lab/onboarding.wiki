@@ -1,0 +1,1 @@
+All members of the Scheuerell Lab are expected to abide by the following code of conduct. Violations of this code are taken very seriously and will be addressed swiftly.
