@@ -1,0 +1,1 @@
+Much of the information contained herein is based upon content from [Steven Roberts](https://fish.uw.edu/faculty/steven-roberts/), [Kirstie Whitaker](https://github.com/WhitakerLab), and [Maureen Ritchey](https://github.com/memobc/).
