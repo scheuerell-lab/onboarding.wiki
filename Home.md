@@ -6,7 +6,9 @@ This information will help you get acquainted with lab policies and procedures.
 
 [1. Code of Conduct](https://github.com/scheuerell-lab/onboarding/wiki/1.-Code-of-Conduct)
 
-[2. Resources on Race & Equity in STEM](https://github.com/scheuerell-lab/onboarding/wiki/2.-Resources)
+[2. Scientific Integrity](https://github.com/scheuerell-lab/onboarding/wiki/2.-Scientific-Integrity)
+
+[3. Resources on Race & Equity in STEM](https://github.com/scheuerell-lab/onboarding/wiki/3.-Resources)
 
 ### Credits
 
