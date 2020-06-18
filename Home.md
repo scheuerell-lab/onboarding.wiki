@@ -8,7 +8,7 @@ This information will help you get acquainted with lab policies and procedures.
 
 [2. Scientific Integrity](https://github.com/scheuerell-lab/onboarding/wiki/2.-Scientific-Integrity)
 
-[3. Resources on Race & Equity in STEM](https://github.com/scheuerell-lab/onboarding/wiki/3.-Resources)
+[3. Resources on Race & Equity in STEM](https://github.com/scheuerell-lab/onboarding/wiki/3.-Resources-on-Race-&-Equity-in-STEM)
 
 ### Credits
 
