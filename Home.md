@@ -10,6 +10,8 @@ This information will help you get acquainted with lab policies and procedures.
 
 [3. Resources on Race & Equity in STEM](https://github.com/scheuerell-lab/onboarding/wiki/3.-Resources-on-Race-&-Equity-in-STEM)
 
+[4. Team collaborations](https://github.com/scheuerell-lab/onboarding/wiki/4.-Team-collaborations)
+
 ### Credits
 
 Much of this information is based upon content developed by [Steven Roberts](https://fish.uw.edu/faculty/steven-roberts/), [Kirstie Whitaker](https://github.com/WhitakerLab), and [Maureen Ritchey](https://github.com/memobc/).
